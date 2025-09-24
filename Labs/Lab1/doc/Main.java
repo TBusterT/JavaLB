@@ -1,3 +1,5 @@
+package Lab1.doc;
+
 import java.util.Scanner;
 
 /**
